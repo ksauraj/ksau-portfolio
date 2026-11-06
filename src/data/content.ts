@@ -40,12 +40,13 @@ export const animationConfig = {
 }
 
 export const heroPhrases = [
-  '> GitOps on Private AKS Clusters',
-  '> Argo CD · Helm · Kustomize · Kong',
-  '> Kubernetes End to End, in Production',
-  '> Alerts Tested in CI, Routed to Owners',
-  '> Cut AWS Costs by ~40% on Fargate',
-  '> Writing Deep Dives on K8s, eBPF & cgroups'
+  '> Main character energy, but in the terminal',
+  '> Deploying on Fridays, unbothered',
+  '> Pipelines that ship while I sleep',
+  '> Uptime is my love language',
+  '> Dashboards that snitch before users do',
+  '> Rooting phones before it was cool',
+  '> If I do it twice, I automate it'
 ]
 export const aboutContent = {
   bio: "Most of my job is making sure nothing interesting happens at 3 AM. Self-healing clusters, deploys that don't need a prayer, CI/CD pipelines that ship while I'm asleep. I write monitoring so good it catches fires before your users even smell smoke. Open source contributor, professional automator of things that shouldn't need a human.",
