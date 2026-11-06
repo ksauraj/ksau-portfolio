@@ -66,7 +66,7 @@ export default function Hero() {
           <a href={`mailto:${personalInfo.email}`} className="hover:text-fg transition-colors">
             {personalInfo.email}
           </a>
-          <a href="/resume.pdf" download
+          <a href="/resume.pdf" download="Sauraj_Kumar_Singh_DevOps_SRE_Resume.pdf"
              className="inline-flex items-center gap-2 border border-fg/20 bg-fg/5 hover:bg-fg hover:text-bg font-mono text-xs text-fg px-4 py-2 transition-all duration-300 btn-glare animate-flicker-glow">
             <span>[ Download Resume ]</span>
           </a>
