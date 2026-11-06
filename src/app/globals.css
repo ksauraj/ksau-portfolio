@@ -225,7 +225,7 @@ html[data-theme='light'] .footer-portrait-light { opacity: 1; }
 }
 
 /* ============================================================
-   Blog prose — matches the portfolio theme (black bg, Space
+   Blog prose - matches the portfolio theme (black bg, Space
    Grotesk display, Inter body, Space Mono code, subtle borders).
    ============================================================ */
 .prose-blog {
@@ -403,7 +403,7 @@ html[data-theme='light'] .skills-terminal { filter: invert(1); }
 html[data-theme='light'] .skills-terminal img { filter: invert(1); }
 
 /* ============================================================
-   Blog code-block copy glare — one-shot sweep on successful copy.
+   Blog code-block copy glare - one-shot sweep on successful copy.
    Mirrors the site's card-glare / btn-glare aesthetic.
    ============================================================ */
 .code-block { position: relative; overflow: hidden; }

@@ -49,7 +49,7 @@ export default function Skills() {
 
         <ScrollReveal delay={0.1}>
           <div className="font-mono text-xs text-fg/40 mb-3 text-left">
-            {"This isn't a demo — it's running live. Switch to manual mode from bottom-right corner, and type a command if you want."}
+            {"This isn't a demo - it's running live. Switch to manual mode from bottom-right corner, and type a command if you want."}
           </div>
           <div ref={terminalRef}>
             <TerminalSkills />

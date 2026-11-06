@@ -11,7 +11,7 @@ ksauraj (full name Sauraj Kumar Singh) is a DevOps Engineer who designs self-hea
 reliable deployment pipelines, and observability stacks that detect issues before
 users do. He is an active open source contributor and a former Android ROM
 maintainer (CipherOS, PixelPlusUI). Currently pursuing a B.Tech in Information
-Technology (AKTU, 2023–2027).
+Technology (AKTU, 2023-2027).
 
 ## Expertise
 

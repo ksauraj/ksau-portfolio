@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="w-[38%] relative hidden lg:block bg-surface border-r border-border">
         <Image
           src="/sauraj.webp"
-          alt={`${personalInfo.name} — ${personalInfo.role}`}
+          alt={`${personalInfo.name} - ${personalInfo.role}`}
           fill
           priority
           sizes="(max-width: 1024px) 0vw, 38vw"
@@ -20,7 +20,7 @@ export default function Footer() {
         />
         <Image
           src="/sauraj-light.jpg"
-          alt={`${personalInfo.name} — ${personalInfo.role}`}
+          alt={`${personalInfo.name} - ${personalInfo.role}`}
           fill
           priority
           sizes="(max-width: 1024px) 0vw, 38vw"

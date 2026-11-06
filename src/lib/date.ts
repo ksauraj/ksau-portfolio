@@ -1,4 +1,4 @@
-// Pure date formatter — safe to import from anywhere (no Node built-ins).
+// Pure date formatter - safe to import from anywhere (no Node built-ins).
 export function formatDate(iso: string): string {
   if (!iso) return ''
   try {

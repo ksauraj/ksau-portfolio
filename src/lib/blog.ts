@@ -66,8 +66,16 @@ function decodeEntities(value: string): string {
     .replace(/&amp;/g, '&')
 }
 
+// Feed text is shown on the site, which uses plain hyphens only.
+function plainDashes(value: string): string {
+  return value
+    .replace(/&(mdash|ndash);|&#(8212|8211);|&#x(2014|2013);/gi, '\u2014')
+    .replace(/(\d)[\u2013\u2014](\d)/g, '$1-$2')
+    .replace(/\s*[\u2013\u2014]\s*/g, ' - ')
+}
+
 function stripHtml(value: string): string {
-  return decodeEntities(value)
+  return plainDashes(decodeEntities(value))
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
     .replace(/<[^>]*>/g, ' ')
     .replace(/\s+/g, ' ')

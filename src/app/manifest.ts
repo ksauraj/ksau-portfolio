@@ -4,7 +4,7 @@ export const dynamic = 'force-static'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Sauraj Kumar Singh — DevOps Engineer',
+    name: 'Sauraj Kumar Singh - DevOps Engineer',
     short_name: 'Sauraj Singh',
     description:
       'DevOps Engineer & Open Source contributor. Building scalable infrastructure with Docker, Kubernetes, Terraform, AWS, and Azure.',

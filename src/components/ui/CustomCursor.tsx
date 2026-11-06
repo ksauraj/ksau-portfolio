@@ -11,7 +11,7 @@ export default function CustomCursor() {
   const outerY = useSpring(mouseY, { stiffness: 150, damping: 20 })
 
   // Only enable the custom cursor on devices with a fine pointer (mouse/trackpad)
-  // and a wide enough screen — never on phones/tablets/touch.
+  // and a wide enough screen - never on phones/tablets/touch.
   const [enabled, setEnabled] = useState(false)
   useEffect(() => {
     const mq = window.matchMedia('(min-width: 768px) and (pointer: fine)')

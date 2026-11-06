@@ -13,7 +13,7 @@ import { ThemeProvider } from '@/components/ui/ThemeProvider'
 import { personalInfo } from '@/data/content'
 
 const SITE_URL = 'https://ksauraj.eu.org'
-const TITLE = 'ksauraj — Sauraj Kumar Singh | DevOps Engineer'
+const TITLE = 'Sauraj Kumar Singh (ksauraj) | DevOps Engineer'
 const DESCRIPTION =
   'ksauraj (Sauraj Kumar Singh) is a DevOps Engineer & Open Source contributor building scalable infrastructure with Docker, Kubernetes, Terraform, AWS, and Azure.'
 
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: '%s | ksauraj',
   },
   description: DESCRIPTION,
-  applicationName: 'ksauraj — Portfolio',
+  applicationName: 'ksauraj - Portfolio',
   authors: [{ name: `${personalInfo.name} (ksauraj)`, url: SITE_URL }],
   creator: 'ksauraj',
   publisher: 'ksauraj',
@@ -63,16 +63,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: SITE_URL,
-    siteName: 'ksauraj — Portfolio',
+    siteName: 'ksauraj - Portfolio',
     title: TITLE,
     description: DESCRIPTION,
     locale: 'en_US',
     images: [
       {
-        url: '/og-image.jpg',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'ksauraj — Sauraj Kumar Singh, DevOps Engineer',
+        alt: 'Sauraj/> wordmark',
       },
     ],
   },
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     creator: '@k_sauraj',
-    images: ['/og-image.jpg'],
+    images: ['/og-image.png'],
   },
   icons: {
     icon: [

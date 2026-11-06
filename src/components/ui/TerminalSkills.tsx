@@ -203,7 +203,7 @@ function AgentDashboard({
           &quot;{quote}&quot;
         </div>
         <div style={{ color: '#2a2a2a', fontSize: '9px', textAlign: 'right', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-          — {quoteAuthor}
+ - {quoteAuthor}
         </div>
       </div>
     </div>
@@ -337,7 +337,7 @@ function hashStr(s: string): number {
   for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) }
   return h >>> 0
 }
-// Deterministic proficiency in the 62–96 range (portfolio skews strong).
+// Deterministic proficiency in the 62-96 range (portfolio skews strong).
 function profOf(name: string): number { return 62 + (hashStr(name) % 35) }
 function profLabel(p: number): string { return p >= 85 ? 'advanced' : p >= 72 ? 'proficient' : 'working' }
 function profBar(p: number, seg = 12): string {
@@ -749,7 +749,7 @@ function SpecSheet({ name }: { name: string }) {
         <span style={{ color: '#aaa' }}>{skill.name}</span>
         <span style={{ color: '#2a2a2a', marginLeft: 'auto', fontSize: '11px' }}>SKILL(1)</span>
       </div>
-      {row('name', <>{skill.name.toLowerCase()} — {CAT_NOUN[catKey]}</>)}
+      {row('name', <>{skill.name.toLowerCase()} - {CAT_NOUN[catKey]}</>)}
       {row('category', <span style={{ color: '#777' }}>{catKey}/</span>)}
       {row('proficiency',
         <span style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>

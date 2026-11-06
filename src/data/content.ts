@@ -53,7 +53,7 @@ export const aboutContent = {
     degree: 'Bachelor of Technology (B.Tech.)',
     major: 'Information Technology',
     institution: 'AKTU',
-    period: '2023 – 2027'
+    period: '2023 - 2027'
   },
   stats: [
     { value: 2, label: 'Yrs Open Source', suffix: '+' },
@@ -80,7 +80,7 @@ export const experiences = [
   {
     role: 'Software Engineer Intern (DevOps)',
     company: 'ES Magico AI Studio',
-    period: 'May 2025 – Present',
+    period: 'May 2025 - Present',
     type: 'Remote',
     bullets: [
       'Built and run a GitOps platform on private AKS dev and prod clusters, with API servers reachable only over VPN: Argo CD (app-of-apps), Helm, Kustomize, Kong Gateway (Gateway API), cert-manager, External Secrets with Azure Key Vault via managed identity, HPA, and Renovate image updates, delivered through GitHub Actions',
@@ -94,7 +94,7 @@ export const experiences = [
   {
     role: 'Backend Developer Intern',
     company: 'Welmun-Tech India Pvt Ltd (Qwego)',
-    period: 'Feb 2025 – Jun 2025',
+    period: 'Feb 2025 - Jun 2025',
     type: 'Remote',
     bullets: [
       'Cut overall AWS infrastructure costs by ~40% (up to 70% on individual services) by migrating to shared AWS Fargate and consolidating underutilized resources',
@@ -136,7 +136,7 @@ export const projects = [
   {
     title: 'ozip_decryption & ofp_to_zip',
     stack: ['GitHub Actions', 'Bash', 'Android Firmware Tooling'],
-    year: '2021–2022',
+    year: '2021-2022',
     description: 'Maintain and extend workflows that decrypt Oppo/Realme OZIP and OFP firmware into flashable zips for the Android ROM community; 298 and 128 forks.',
     links: [
       { label: 'ozip_decryption', href: 'https://github.com/ksauraj/ozip_decryption' },
@@ -147,7 +147,7 @@ export const projects = [
   {
     title: 'ksau',
     stack: ['Go', 'Bash', 'Microsoft Graph API'],
-    year: '2021–2025',
+    year: '2021-2025',
     description: 'CLI and web tool for OneDrive file uploads via Microsoft Graph API; migrated from Bash to Go for concurrency and maintainability. Deployed at ksau.ksauraj.eu.org.',
     links: [
       { label: 'GitHub', href: 'https://github.com/global-index-source/ksau-go' },
@@ -160,7 +160,7 @@ export const openSource = [
   {
     title: 'CipherOS Maintainer',
     stack: ['Android', 'CI/CD', 'GitHub Actions', 'YAML'],
-    year: '2021–2022',
+    year: '2021-2022',
     description: 'Maintained the Android ROM build and device tree for RMX2151, and ran GitHub Actions CI/CD workflows to automate build releases.',
     links: [
       { label: 'Website', href: 'https://cipheros.online' }
@@ -170,7 +170,7 @@ export const openSource = [
   {
     title: 'PixelPlusUI Maintainer',
     stack: ['Android', 'Bash', 'OTA Updates', 'AOSP'],
-    year: '2021–2022',
+    year: '2021-2022',
     description: 'Maintained Android ROM builds for RMX2151, shipped timely OTA updates to the community, and automated CI-based file uploads for build releases.',
     links: [
       { label: 'XDA Thread', href: 'https://xdaforums.com/t/rom-official-11-0-rmx2151-pixelplus-ui-3-9-aosp-2021-09-12.4283233/' },
